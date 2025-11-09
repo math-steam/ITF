@@ -1,0 +1,306 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>中華民國國際跆拳道聯盟推廣協會 CHINESE-TAIPEI INTERNATIONAL TAEKWON-DO FEDERATION</title>
+    <meta name="Keywords" content="跆拳道,ITF,國際跆拳道,ITF跆拳道,taekwondo,taekwon-do,Taiwan" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <style type="text/css">
+<!--
+body {
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+#PageAll {
+	height: 100%;
+	width: 100%;
+}
+#TopPage {
+	margin: 0px;
+	padding: 0px;
+	height: 151px;
+	width: 100%;
+	background-color: #569ee7;
+	float: none;
+	text-align: center;
+}
+
+ol,ul {
+	padding:0;
+	margin:0;
+	background-color: #A4C4EA;
+}
+ 
+ol li.submenu {
+	float:left;
+	list-style:none;
+	margin:0;
+	padding:0;
+	position:relative;
+	background:#2c6dbd;
+	height: 29px;
+}
+ 
+li {
+	margin:0;
+	text-align: left;
+	padding-top: 0.4em;
+	padding-right: 1em;
+	padding-bottom: 0.4em;
+	padding-left: 1em;
+	font-family: "新細明體", "標楷體", "Arial Narrow";
+	text-decoration: none;
+	line-height: 16px;
+	font-style: normal;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #508CD6;
+	color: #2A6DBD;
+}
+ 
+li:hover {
+	background:#FF0;
+}
+ 
+ol ul {
+	list-style:none;
+	display:none;
+	position:absolute;
+	left:0;
+	top:30px;
+	border:0px solid;
+	color: #FFF;
+}
+ 
+li:hover ul{
+	display:block;
+}	
+#TopPage2 {
+list-style:none;
+	width: 100%;
+	height: 30px;
+	background-color: #569EE7;
+text-align: center;
+}
+.a_text {
+	color: #143174;
+	font-size: 12px;
+	font-style: normal;
+	font-family: "新細明體", "標楷體", "Arial Narrow";
+	text-align: left;
+	text-decoration: none;
+}
+.a_text:hover {
+	color: #333;
+}
+.ContentPage {
+	height: 100%;
+	width: 100%;
+	float: left;
+}
+.ContentLeft {
+	height: 100%;
+	width: 180px;
+	float: left;
+	position: inherit;
+}
+.ContentMiddle {
+	height: 100%;
+	width: auto;
+}
+.ContentRight {
+	height: auto;
+	background-color: #f6e8bc;
+	width: 146px;
+	float: right;
+}
+.ContentRight2 {
+	height: auto;
+	background-color: #f6e8bc;
+	width: 230px;
+	float: right;
+}
+.MiddleLeft {
+	width: auto;
+	height: 100%;
+	float: none;
+	text-align: center;
+}
+.ReservedTxt {
+	font-family: "新細明體", "標楷體", "Arial Narrow";
+	font-size: 12px;
+	line-height: 18px;
+	color: #333;
+}
+.DownPage {
+	height: 100%;
+	width: 100%;
+}
+-->
+</style>
+
+<script src="/Scripts/swfobject_modified.js" type="text/javascript"></script>
+</head>
+<body ><!--oncontextmenu="return false"-->
+
+    <form id="form1" runat="server">
+<div id="PageAll" style="OVERFLOW-y : Hidden">
+
+<div id="TopPage">
+	<table border="0" align="center" cellpadding="0" cellspacing="0">
+	<tr>
+<td width="30%" bgcolor="#569ee7">&nbsp;</td>
+		<td><a href="http://www.itf-tkd.org/" target="_blank"><img src="/images/Itf_logo.jpg" width="165" height="151" border="0" /></a></td>
+		<td><img src="/images/Itftpe_logo.jpg" width="146" height="151" border="0" /></td>
+		<td><img src="/images/ItfTpe_title.jpg" width="502" height="151" border="0" /></td>
+		<td><object id="FlashID" classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="179" height="151">
+		  <param name="movie" value="/images/itftpe.swf" />
+		  <param name="quality" value="high" />
+		  <param name="wmode" value="opaque" />
+		  <param name="swfversion" value="10.0.0.0" />
+		  <!-- 此 param 標籤會提示使用 Flash Player 6.0 r65 和更新版本的使用者下載最新版本的 Flash Player。如果您不想讓使用者看到這項提示，請將其刪除。 -->
+		  <param name="expressinstall" value="/Scripts/expressInstall.swf" />
+		  <!-- 下一個物件標籤僅供非 IE 瀏覽器使用。因此，請使用 IECC 將其自 IE 隱藏。 -->
+		  <!--[if !IE]>-->
+		  <object type="application/x-shockwave-flash" data="/images/itftpe.swf" width="179" height="151">
+		    <!--<![endif]-->
+		    <param name="quality" value="high" />
+		    <param name="wmode" value="opaque" />
+		    <param name="swfversion" value="10.0.0.0" />
+		    <param name="expressinstall" value="/Scripts/expressInstall.swf" />
+		    <!-- 瀏覽器會為使用 Flash Player 6.0 和更早版本的使用者顯示下列替代內容。 -->
+		    <div>
+		      <h4>這個頁面上的內容需要較新版本的 Adobe Flash Player。</h4>
+		      <p><a href="http://www.adobe.com/go/getflashplayer"><img src="http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif" alt="取得 Adobe Flash Player" width="112" height="33" /></a></p>
+		      </div>
+		    <!--[if !IE]>-->
+		    </object>
+		  <!--<![endif]-->
+	    </object></td>
+		<td width="70%" background="/images/TopRight_Bk.jpg">&nbsp;</td>
+	</tr>
+	</table>
+  </div>
+
+<!-- ====================== -->
+<div id="TopPage2">
+<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0"><tr>
+<td bgcolor="#2c6dbd"><img src="/images/Top2Lift_Bk2.jpg" width="100" height="29" /></td>
+<td width="100%" bgcolor="#2c6dbd" align="center" height="30">
+
+<table width="860" border="0" cellpadding="0" cellspacing="0"><tr><td width="860" align="right" > <!--nowrap="nowrap"-->
+<ol>
+	<li class="submenu"><a href="/"><img src="/images/home_button.gif" alt="回首頁"  width="61" height="29" border="0" /></a>
+		<ul>
+
+		</ul>
+	</li>
+	<li class="submenu"><a href="/TkdHistory/KoreaHistory_01.aspx"><img src="/images/History_button.gif" alt="跆拳道歷史"  border="0" /></a>
+		<ul>
+			<li><a href="/TkdHistory/KoreaHistory_01.aspx" class="a_text">歷史簡介</a></li>
+            <li><a href="/Tkd_times/Tkd_times.aspx" class="a_text">2000 Taekwon-Do Time訪問跆拳道創始人</a></li>
+			<li><a href="/ITF_WTF/TalksList.aspx" class="a_text">ITF＆WTF</a></li>
+            <li><a href="/Transform/Transform.aspx" class="a_text">ITF特爾演變</a></li>
+			<li><a href="/About/about_itftpe.aspx" class="a_text">本會簡介</a></li>
+		</ul></li>
+	<li class="submenu"><a href="/Theory/What_is_Tkd_01.aspx"><img src="/images/Theory_button.gif" alt="跆拳道理論" border="0" /></a>
+		<ul>
+			<li><a href="http://www.itftpe.org.tw/Theory/What_is_Tkd_01.aspx" class="a_text">跆拳道是什麼</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Tkd_spirit_02.aspx" class="a_text">TKD精神</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Spirit_explained_03.aspx" class="a_text">TKD精神詳解</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Tkd_explained_04.aspx" class="a_text">TKD釋譯</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Tkd_Morality_05.aspx" class="a_text">TKD修養</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Tkd_Training_06.aspx" class="a_text">TKD特點及訓練基礎</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Tkd_Technology_07.aspx" class="a_text">TKD技術</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Black_ribbon_08.aspx" class="a_text">TKD黑帶必看</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Coaches_teach_09.aspx" class="a_text">TKD教練授課步驟細則</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/coach_condition_10.aspx" class="a_text">理想的TKD教練必要條件</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Seven_Power_11.aspx" class="a_text">TKD訓練你的七種力量</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Vitality_Tkd_12.aspx" class="a_text">活生生的TKD精神</a></li>
+			<li><a href="http://www.itftpe.org.tw/Theory/Do_not_know_13.aspx" class="a_text">我們是否為無知的跆拳人</a></li>
+            <li><a href="http://www.itftpe.org.tw/Theory/國際跆拳道聯盟腰帶顏色的象徵意義.html" class="a_text" target="_blank">國際跆拳道聯盟腰帶顏色的象徵意義</a></li>
+		</ul></li>
+	<li class="submenu"><a href="#"><img src="/images/Lesson_button.gif" alt="課程資訊" border="0" /></a>
+		<ul>
+			<li><a href="/LessonInfo/Manual.aspx" class="a_text">ITF跆拳道級數訓練手冊</a></li>
+			<li><a href="/LessonInfo/LessonProgre.aspx" class="a_text">級數課程進度表</a></li>
+			<li><a href="/LessonInfo/Learning.aspx" class="a_text">級段學習特爾</a></li>
+			<li><a href="/LessonInfo/Conversion.aspx" class="a_text">ITF跆拳道段位轉換要點中英文對照版</a></li>
+            <li><a href="國際跆拳道聯盟特爾最後收腳注意.pdf" class="a_text">國際跆拳道聯盟特爾最後收腳注意</a></li>
+		</ul></li>
+	<li class="submenu"><a href="/ContestRules/ContestRules_01.aspx"><img src="/images/Rule_button.gif" alt="競賽規則" border="0" /></a>
+		<ul>
+			<li><a href="/ContestRules/ContestRules_01.aspx" class="a_text">最新ITF比賽章程</a></li>
+		</ul></li>
+	<li class="submenu"><a href="#"><img src="/images/Referee_button.gif" alt="裁判規則" width="86" height="29" border="0" /></a>
+		<ul>
+			<li><a href="/Judge/Rule.aspx" class="a_text">INTERNATIONAL TAEKWON裁判規則</a></li>
+			<li><a href="/Judge/Notice.aspx" class="a_text">裁判須知</a></li>
+		</ul></li>
+	<li class="submenu"><a href="#"><img src="/images/Multimedia_button.gif" alt="多媒體" width="72" height="29" border="0" /></a>
+		<ul>
+			<li><a href="http://www.youtube.com/watch?v=Y3sAnvnUPaw&list=UU79TJF2JfAw8HydVD1mLGSw&index=32" class="a_text" target="_blank">ITF Sparring 對練</a></li>
+			<li><a href="http://www.youtube.com/watch?v=zn5vYFmb_08&list=UU79TJF2JfAw8HydVD1mLGSw&index=21" class="a_text" target="_blank">ITF Self-Defense 自衛術</a></li>
+			<li><a href="http://www.youtube.com/watch?v=oVHdQ3yuMew" class="a_text" target="_blank">ITF Power 功力擊破</a></li>
+			<li><a href="http://www.youtube.com/watch?v=nlr9APHJs6o" class="a_text" target="_blank">ITF Special Techniques 特技擊破</a></li>
+		</ul></li>
+	<li class="submenu"><a href="/Dojo/index.aspx"><img src="/images/Dojo_button.gif" alt="道場介紹" width="89" height="29" border="0" /></a>
+		<ul>
+        	<li><a href="/Dojo/DoJo_01.aspx" class="a_text">永和跆拳道全民運動中心</a></li>
+			<li><a href="/Dojo/DoJo.aspx" class="a_text">正統跆拳道ITF教室</a></li>
+            
+		</ul></li>
+	<li class="submenu"><a href="#"><img src="/images/Link_button.gif" alt="相關連結" width="87" height="29" border="0" /></a>
+		<ul>
+			<li><a href="/Link/Link_01.aspx" class="a_text">國內連結</a></li>
+			<li><a href="/Link/Link_02.aspx" class="a_text">國外連結</a></li>
+
+		</ul></li>
+	<li class="submenu"><a href="/Q_and_A/QApage_01.aspx">
+        <img src="/images/qa_button.gif" border="0" /></a>
+		<ul>
+		</ul></li>
+<!--=============備用=============-->
+<!--
+	<li class="submenu"><a href="#">清單類</a>
+		<ul>
+			<li><a href="#">第一節</a></li>
+			<li><a href="#">第二節</a></li>
+			<li><a href="#">第三節</a></li>
+			<li><a href="#">第四節</a></li>
+			<li><a href="#">第五節</a></li>
+			<li><a href="#">第六節</a></li>
+		</ul></li>
+-->
+
+</ol></td></tr></table>
+</td>
+<td bgcolor="#2A6DBD"><img src="/images/Top2Right_Bk.jpg" width="118" height="30" /></td>
+</tr>
+</table>
+</div>
+
+
+    <div id="DownPage">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+
+
+</div>
+<script type="text/javascript">
+<!--
+    swfobject.registerObject("FlashID");
+//-->
+</script>
+    </form>
+</body>
+</html>

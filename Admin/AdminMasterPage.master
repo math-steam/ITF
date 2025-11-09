@@ -1,0 +1,180 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="Admin_AdminMasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>中華民國國際跆拳道聯盟推廣協會 網站管理後台</title>
+
+    <style type="text/css">
+        body {
+            padding: 0px; 
+            margin: 0px; 
+            background-color: #CCFFFF;
+            }
+            
+        .LinkBtn {
+	    font-family: Arial, Helvetica, "微軟正黑體", "新細明體";
+	    font-size: 1em;
+	    color: #99CCFF;
+	    padding-left: 0px;
+    }
+    </style>
+
+    <asp:ContentPlaceHolder id="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div style="width: 100%">
+    
+    <div id="LeftContent" 
+            style="float: left; background-color: #003399; color: #99CCFF; font-weight: bold; width: 25%; padding: 0px; margin: 0px; ">
+    <!--============================左邊選單====開始============================-->
+    
+    <p style="padding: 0px; margin: 0px; background-color: #6699FF; color: #000066; font-weight: bold;" align="center">
+    <br />中華民國國際跆拳道聯盟推廣協會 <br /><br />網站管理後台<br /><br />
+    </p>
+
+    <!--<hr color="#00FFFF" />-->
+    <!--===============最新消息設定=====開始=================-->
+    <!--<p align="center">-->
+    <asp:LinkButton ID="News_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="News_LinkBtn_Click" Visible="False">最新消息管理</asp:LinkButton>
+<!--&nbsp;</p>
+
+    <p align="center">-->
+    <asp:LinkButton ID="NewsType_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="NewsType_LinkBtn_Click" Visible="False">最新消息分類設定</asp:LinkButton>
+<!--&nbsp;</p>-->
+
+    <!--===============最新消息設定=====結束=================-->
+
+        <hr color="#00FFFF" />
+    <!--===============課程基本設定=====開始=================-->
+<p align="center">
+    <asp:LinkButton ID="ClassRecordLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="ClassRecordLinkBtn_Click">上課點名</asp:LinkButton>
+&nbsp;</p>
+
+<p align="center">
+    <asp:LinkButton ID="MBLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="MBLinkBtn_Click">學員資料</asp:LinkButton>
+&nbsp;</p>
+
+<p align="center">
+    <asp:LinkButton ID="ClassLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="ClassLinkBtn_Click">班級設定</asp:LinkButton>
+&nbsp;</p>
+
+<p align="center">
+    <asp:LinkButton ID="DegreeLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="DegreeLinkBtn_Click">級數資料設定</asp:LinkButton>
+&nbsp;</p>
+
+<p align="center">
+    <asp:LinkButton ID="SkillSetLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="SkillSetLinkBtn_Click">技能分類設定</asp:LinkButton>
+&nbsp;</p>
+
+<p align="center">
+    <asp:LinkButton ID="SkillTypeLinkBtn" CssClass="LinkBtn" runat="server" 
+        onclick="SkillTypeLinkBtn_Click">技能設定</asp:LinkButton>
+&nbsp;</p>
+    <!--===============課程基本設定=====結束=================-->
+
+ <!--<hr color="#00FFFF" />-->
+    <!--===============產品之相關基本設定=====開始=================-->
+    <p align="center">
+        <asp:LinkButton ID="Products_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="Products_LinkBtn_Click" Visible="False">產品管理</asp:LinkButton>
+    </p>
+    <p align="center">
+        <asp:LinkButton ID="PType_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="PType_LinkBtn_Click" Visible="False">產品類別設定</asp:LinkButton>
+    </p>
+ <!--===============產品之相關基本設定=====結束=================-->
+   <hr color="#00FFFF" />
+
+   
+   <!--===============網站產品基本設定====開始===========-->
+   <p align="center">
+        <asp:LinkButton ID="Location_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="Location_LinkBtn_Click" Visible="False">工場資料設定</asp:LinkButton>
+    </p>
+    <!--===============網站基本設定====結束===========-->
+
+
+    <!--===============頁面功能選項設定===開始===========-->
+    <p align="center">
+        <asp:LinkButton ID="PageOptions_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="PageOptions_LinkBtn_Click">網站功能選項設定</asp:LinkButton>
+        </p>
+        <p align="center">
+            <asp:LinkButton ID="PageFile_LinkBtn" CssClass="LinkBtn" runat="server" 
+                onclick="PageFile_LinkBtn_Click">網頁連結設定</asp:LinkButton>
+        </p>
+    <!--===============頁面功能選項設定===結束===========-->
+
+
+    <!--===============網站設定===開始===========-->
+
+    <hr color="#00FFFF" />
+
+        <p align="center">
+        <asp:LinkButton ID="PageLevel_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="PageLevel_LinkBtn_Click">網站項目層次設定</asp:LinkButton>
+        </p>
+        <p align="center">
+        <asp:LinkButton ID="AccountLevel_LinkBtn" CssClass="LinkBtn" runat="server" 
+                Visible="False" >帳號群組層次設定</asp:LinkButton>
+        </p>
+
+        <p align="center">
+            <asp:LinkButton ID="ValueSet_LinkBtn" CssClass="LinkBtn" runat="server" 
+                onclick="ValueSet_LinkBtn_Click">網站數值與參數設定</asp:LinkButton>
+        </p>
+    <!--===============網站設定===結束===========-->
+
+
+
+
+    <!--===============帳號權限設定===開始===========-->
+     <hr color="#00FFFF" />
+    <p align="center">
+        <asp:LinkButton ID="AccountSet_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="AccountSet_LinkBtn_Click">帳號設定</asp:LinkButton></p>
+    <p align="center">
+        <asp:LinkButton ID="Authority_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="Authority_LinkBtn_Click">群組權限設定</asp:LinkButton>
+    </p>
+    <p align="center">
+        <asp:LinkButton ID="AccountGroups_LinkBtn" CssClass="LinkBtn" runat="server" 
+            onclick="AccountGroups_LinkBtn_Click">帳號群組設定</asp:LinkButton></p>
+
+    <!--===============帳號權限設定===結束===========-->
+    <hr color="#00FFFF" />
+
+    <p align="center"><asp:LinkButton ID="Logout_LinkBtn" runat="server" 
+            CssClass="LinkBtn" onclick="Logout_LinkBtn_Click">登出</asp:LinkButton></p>
+
+    <hr color="#00FFFF" />
+    <!--============================左邊選單====結束============================-->
+    </div>
+
+    <div id="RightContent" style="float: left; width: 75%;">
+    <!--============================右邊內容====開始============================-->
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+
+
+        </asp:ContentPlaceHolder>
+    <!--============================右邊內容====結束============================-->
+    </div>
+
+
+    </div>
+    </form>
+</body>
+</html>
